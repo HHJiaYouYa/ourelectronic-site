@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OurElectronic — AI-Assisted Engineering Software for Embedded Systems &amp; Motor Control</title>
+  <meta name="description" content="OurElectronic builds specialized engineering software for embedded hardware R&D and automated FOC motor commissioning." />
+  <style>
+    :root { --bg:#0b0e14; --surface:#121722; --surface-2:#181f2e; --border:#252f44; --text:#e6edf7; --muted:#93a1b8; --accent:#2dd4bf; --accent-2:#38bdf8; }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+    a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+    .container{max-width:1080px;margin:0 auto;padding:0 24px}
+    header{position:sticky;top:0;z-index:20;background:rgba(11,14,20,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:#fff}
+    .mark{width:28px;height:28px;border-radius:7px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:grid;place-items:center;color:#081018;font-weight:800;font-size:14px}
+    .nav-links{display:flex;gap:26px;font-size:14px} .nav-links a{color:var(--muted)} .nav-links a:hover{color:#fff;text-decoration:none}
+    .hero{padding:84px 0 60px;background:radial-gradient(800px 380px at 50% 0%,rgba(45,212,191,.10),transparent 70%)}
+    .badge{display:inline-flex;padding:6px 12px;border-radius:999px;background:rgba(45,212,191,.12);border:1px solid rgba(45,212,191,.28);color:var(--accent);font-size:13px;font-weight:500;margin-bottom:20px}
+    h1{font-size:clamp(32px,4.8vw,50px);line-height:1.12;letter-spacing:-.03em;max-width:820px;margin-bottom:20px}
+    .hero p{font-size:18px;color:var(--muted);max-width:680px;margin-bottom:32px}
+    .actions{display:flex;flex-wrap:wrap;gap:14px}
+    .btn{display:inline-flex;align-items:center;padding:12px 22px;border-radius:8px;font-size:15px;font-weight:600}
+    .btn-primary{background:var(--accent);color:#071314} .btn-secondary{background:var(--surface-2);color:var(--text);border:1px solid var(--border)}
+    .metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:52px;padding-top:32px;border-top:1px solid var(--border)}
+    .m-val{font-size:24px;font-weight:700;color:#fff} .m-lbl{font-size:13px;color:var(--muted);margin-top:4px}
+    section{padding:68px 0}
+    .kicker{color:var(--accent);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px}
+    h2{font-size:clamp(24px,3.2vw,34px);letter-spacing:-.02em;margin-bottom:12px}
+    .sub{color:var(--muted);max-width:660px;margin-bottom:36px}
+    .card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:32px;margin-bottom:28px}
+    .card-top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px}
+    .card h3{font-size:24px;color:#fff}
+    .tag{font-size:12px;font-weight:600;padding:4px 10px;border-radius:6px;background:var(--surface-2);border:1px solid var(--border);color:var(--accent-2)}
+    .desc{color:var(--muted);margin-bottom:20px;max-width:820px}
+    .pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+    .pill{font-size:12.5px;padding:5px 11px;border-radius:6px;background:rgba(255,255,255,.04);border:1px solid var(--border);color:#cbd5e1}
+    .specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;padding-top:20px;border-top:1px solid var(--border)}
+    .spec-k{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+    .spec-v{font-size:15px;font-weight:600;color:#fff;margin-top:4px}
+    .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+    .card-sm{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:24px}
+    .card-sm h3{font-size:17px;margin-bottom:8px;color:#fff} .card-sm p{font-size:14px;color:var(--muted)}
+    .cta{background:linear-gradient(135deg,rgba(45,212,191,.08),rgba(56,189,248,.08));border:1px solid var(--border);border-radius:16px;padding:36px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+    footer{border-top:1px solid var(--border);padding:32px 0;color:var(--muted);font-size:13.5px}
+    .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><span class="mark">OE</span><span>OurElectronic</span></div>
+      <nav class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#ai-workflow">AI Workflow</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="badge">Embedded Systems &amp; Motor Control Engineering</div>
+        <h1>AI-Assisted Engineering Software for Hardware &amp; Motor Control Teams</h1>
+        <p>OurElectronic builds specialized software that accelerates embedded product development—from automated FOC motor commissioning benches to end-to-end EVT/DVT/PVT requirements and R&amp;D lifecycle management.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#products">Explore Products</a>
+          <a class="btn btn-secondary" href="mailto:founder@ourelectronic.com">Contact Founder</a>
+        </div>
+        <div class="metrics">
+          <div><div class="m-val">20 kHz ISR</div><div class="m-lbl">Real-time FOC telemetry &amp; deterministic diagnostics</div></div>
+          <div><div class="m-val">RFQ &rarr; MP</div><div class="m-lbl">Full hardware stage &amp; requirements traceability</div></div>
+          <div><div class="m-val">Live &amp; HIL</div><div class="m-lbl">Physical DUT+Dyno rigs &amp; coupled physics simulation</div></div>
+          <div><div class="m-val">AI-Native</div><div class="m-lbl">Automated fault analysis &amp; datasheet parsing</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products">
+      <div class="container">
+        <div class="kicker">Flagship Software</div>
+        <h2>Built for Real Benchtop &amp; Production Workflows</h2>
+        <p class="sub">Two active engineering tools built for motor drive developers and embedded hardware teams.</p>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>FOC Bench Studio</h3>
+            <span class="tag">v3.0 &middot; Active</span>
+          </div>
+          <p class="desc">An automated Field-Oriented Control (FOC) motor commissioning and test-bench workbench. Run manual or automated tuning across speed loops, current loops, field weakening, observers, pump, and appliance load profiles—supporting both live DUT + Dyno hardware rigs and coupled physics simulation.</p>
+          <div class="pills">
+            <span class="pill">Live Parameter Hot-Tuning</span>
+            <span class="pill">DUT + Dyno Load Control</span>
+            <span class="pill">20 kHz ISR Timing Monitor</span>
+            <span class="pill">Deterministic Physics Diagnostics</span>
+            <span class="pill">Coupled HIL / Mock Simulation</span>
+          </div>
+          <div class="specs">
+            <div><div class="spec-k">Control Loops</div><div class="spec-v">Speed, Current (Id/Iq), Field Weakening, Observer</div></div>
+            <div><div class="spec-k">Telemetry Rate</div><div class="spec-v">20 kHz ISR (~23.8 &mu;s cycle)</div></div>
+            <div><div class="spec-k">Load Profiles</div><div class="spec-v">Torque, Speed, Pump, Compressor, Static Friction</div></div>
+            <div><div class="spec-k">AI Roadmap</div><div class="spec-v">Automated fault-log &amp; PI tuning assistant</div></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>OurElectronic R&amp;D Hub</h3>
+            <span class="tag">v1.22 &middot; Active</span>
+          </div>
+          <p class="desc">A project lifecycle and requirements management platform purpose-built for embedded hardware &amp; firmware teams. Track hardware milestones from RFQ through EVT, DVT, PVT, and Mass Production (MP), manage engineering change orders (ECOs), monitor engineer workload, and maintain deliverable checklists in one workspace.</p>
+          <div class="pills">
+            <span class="pill">RFQ / EVT / DVT / PVT / MP</span>
+            <span class="pill">Requirements &amp; Change Management</span>
+            <span class="pill">R&amp;D Deliverables &amp; Approvals</span>
+            <span class="pill">Engineer Workload Balancing</span>
+            <span class="pill">VAVE &amp; FCT Fixture Tracking</span>
+          </div>
+          <div class="specs">
+            <div><div class="spec-k">Hardware Stages</div><div class="spec-v">RFQ &rarr; EVT &rarr; DVT &rarr; PVT &rarr; MP</div></div>
+            <div><div class="spec-k">Project Types</div><div class="spec-v">New Platform, Derivative, VAVE, FCT Test Fixtures</div></div>
+            <div><div class="spec-k">Governance</div><div class="spec-v">ECO approvals, risk alerts, budget &amp; retrospectives</div></div>
+            <div><div class="spec-k">AI Roadmap</div><div class="spec-v">Datasheet parsing &amp; spec traceability matrix</div></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="ai-workflow">
+      <div class="container">
+        <div class="kicker">AI Engineering Integration</div>
+        <h2>Bringing Modern LLMs into Electronics R&amp;D</h2>
+        <p class="sub">Integrating large-language-model workflows directly into hardware commissioning and embedded project pipelines.</p>
+        <div class="grid-3">
+          <div class="card-sm"><h3>Motor Fault &amp; Waveform Diagnostics</h3><p>Analyze FOC step-response anomalies, oscillation logs, bus-voltage drops, and ISR bottlenecks to suggest PI/FOC parameter adjustments and generate commissioning reports.</p></div>
+          <div class="card-sm"><h3>Datasheet &amp; Spec Traceability</h3><p>Parse MCU, driver IC, and motor datasheets into structured hardware requirements, flagging spec conflicts and generating EVT/DVT verification test cases.</p></div>
+          <div class="card-sm"><h3>Automated R&amp;D Risk Briefings</h3><p>Synthesize schedule blockers, engineering change impacts, and FCT fixture bottlenecks into concise weekly engineering reviews for hardware leads.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="cta">
+          <div>
+            <h2>Get in Touch with OurElectronic</h2>
+            <p style="color:var(--muted);margin-top:6px">Founded by Ray Huang in Suzhou, China. Reach out for technical demos or partnerships.</p>
+          </div>
+          <a class="btn btn-primary" href="mailto:founder@ourelectronic.com">founder@ourelectronic.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container foot">
+      <div>&copy; 2027 OurElectronic (ourelectronic.com). Independent Engineering Software Studio.</div>
+      <div>Contact: <a href="mailto:founder@ourelectronic.com">founder@ourelectronic.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>
